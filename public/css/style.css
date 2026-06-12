@@ -1,0 +1,237 @@
+/* Reset styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page body styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fbfaf7;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* Site header styling */
+header {
+  background-color: #f4c20d;
+  color: #222222;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #333333;
+}
+
+/* Header heading */
+header h1 {
+  font-size: 24px;
+}
+
+/* Layout container for sidebar and content */
+.layout-container {
+  display: flex;
+  min-height: calc(100vh - 72px);
+}
+
+/* Sidebar navigation container */
+.sidebar {
+  width: 250px;
+  background-color: #f1ebd9;
+  padding: 20px;
+  border-right: 2px solid #dcd5c0;
+}
+
+/* Navigation lists */
+.sidebar ul {
+  list-style-type: none;
+}
+
+/* Navigation list items */
+.sidebar li {
+  margin-bottom: 12px;
+}
+
+/* Navigation links */
+.sidebar a {
+  display: block;
+  color: #333333;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  font-weight: bold;
+  background-color: #e6dfcb;
+}
+
+/* Navigation hover state */
+.sidebar a:hover {
+  background-color: #f4c20d;
+  color: #111111;
+}
+
+/* Navigation active state */
+.sidebar a.active {
+  background-color: #f4c20d;
+  color: #111111;
+  border: 1px solid #333333;
+}
+
+/* Main content area */
+.content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Page titles */
+.content h2 {
+  margin-bottom: 20px;
+  color: #222222;
+  font-size: 22px;
+}
+
+/* Content cards */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #dcd5c0;
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Content card headings */
+.card h3 {
+  margin-bottom: 15px;
+  color: #222222;
+  font-size: 18px;
+}
+
+/* Bullet list inside cards */
+.card ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+/* Card list items */
+.card li {
+  margin-bottom: 8px;
+}
+
+/* Sub-card styles for entities */
+.entity-block {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+/* Remove border from last entity block */
+.entity-block:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+/* Entity labels */
+.entity-label {
+  font-weight: bold;
+  color: #444444;
+}
+
+/* Filter panel layout */
+.filters-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Individual filter input group */
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+}
+
+/* Filter label */
+.filter-group label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* Filter select element */
+.filter-group select {
+  padding: 8px 12px;
+  border: 1px solid #b8b099;
+  border-radius: 4px;
+  background-color: #faf9f6;
+  font-size: 14px;
+  color: #333333;
+}
+
+/* Outcomes table styling */
+#outcomes-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+/* Table header and data cell borders */
+#outcomes-table th, #outcomes-table td {
+  border: 1px solid #dcd5c0;
+  padding: 12px;
+  text-align: left;
+}
+
+/* Table header cells */
+#outcomes-table th {
+  background-color: #f1ebd9;
+  font-weight: bold;
+  color: #222222;
+}
+
+/* Table alternating rows */
+#outcomes-table tr:nth-child(even) {
+  background-color: #faf9f6;
+}
+
+/* Summary metrics container */
+.summary-metrics {
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+/* Insight info container */
+.insight-box {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #fff9e6;
+  border: 1px solid #f4c20d;
+  border-radius: 4px;
+}
+
+/* Insight box headings */
+.insight-box h4 {
+  color: #7a5f00;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+/* Insight text content */
+.insight-box p {
+  font-style: italic;
+  color: #444444;
+}
+
+/* Responsive screen adaptation */
+@media (max-width: 768px) {
+  .layout-container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 2px solid #dcd5c0;
+  }
+  .content {
+    padding: 15px;
+  }
+}

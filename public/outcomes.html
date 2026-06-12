@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Investigating Road Incidents - Outcomes</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Investigating Victorian Road Incidents</h1>
+  </header>
+
+  <div class="layout-container">
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us & Mission</a></li>
+        <li><a href="outcomes.html" class="active">Outcomes & Injuries</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="content">
+      <h2>People & Injuries Sustained</h2>
+      <p>This page provides a summarised view of people-related road incident outcomes. Use the filters to compare how ejection status, hospitalisation and injury outcome affect the total number of people recorded in the dataset.</p>
+
+      <!-- Filter Panel -->
+      <section class="card filter-card">
+        <h3>Filter Incident Data</h3>
+        <div class="filters-grid">
+          <!-- Ejected Filter -->
+          <div class="filter-group">
+            <label for="filter-ejected">Ejected from vehicle:</label>
+            <select id="filter-ejected">
+              <option value="All">All</option>
+              <option value="Yes">Yes</option>
+              <option value="No">No</option>
+            </select>
+          </div>
+
+          <!-- Hospital Filter -->
+          <div class="filter-group">
+            <label for="filter-hospital">Taken to hospital:</label>
+            <select id="filter-hospital">
+              <option value="All">All</option>
+              <option value="Yes">Yes</option>
+              <option value="No">No</option>
+            </select>
+          </div>
+
+          <!-- Injury Filter -->
+          <div class="filter-group">
+            <label for="filter-injury">Injury outcome:</label>
+            <select id="filter-injury">
+              <option value="All">All</option>
+              <option value="Fatal Injury">Fatal Injury</option>
+              <option value="Serious Injury">Serious Injury</option>
+              <option value="Minor Injury">Minor Injury</option>
+              <option value="No Injury">No Injury</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results Panel -->
+      <section class="card">
+        <h3>Summarised Incident Data</h3>
+        <p>The table below is generated from the SQLite database using grouped and filtered summary results.</p>
+        <!-- Summary Table -->
+        <table id="outcomes-table">
+          <thead>
+            <tr>
+              <th>Ejected from Vehicle</th>
+              <th>Taken to Hospital</th>
+              <th>Injury Outcome</th>
+              <th>Total People</th>
+            </tr>
+          </thead>
+          <tbody id="outcomes-tbody">
+            <!-- Dynamically populated rows -->
+          </tbody>
+        </table>
+
+        <!-- Summary metrics -->
+        <div class="summary-metrics">
+          <p>Total People Count: <strong id="total-people-count">0</strong></p>
+        </div>
+
+        <!-- Dynamic text insight -->
+        <div class="insight-box">
+          <h4>Data Insights</h4>
+          <p id="insight-text">Select filters above to update summary outcomes and view key safety insights.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Client-side script -->
+  <script src="js/outcomes.js"></script>
+</body>
+</html>
